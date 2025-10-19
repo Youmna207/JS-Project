@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Register Page</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/style-register.css">
+        <link rel="stylesheet" href="css/all.css">
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+    </head>
+<body>
+    <nav>
+        <a class="logo-name" href="index.html">
+            <img class="logo" src="images/images.jpg" alt="logo"></img>
+            <h2 class="logo-h1">apple</h2>
+        </a>
+    </nav>
+    <div class="container">
+        <div class="form-container">
+            <form action="" id="register-form">
+                <div class="form-names row">
+                    <div class="form-content col-md-6">
+                        <label for="firstName">First Name</label>
+                        <input type="text" class="form-control" id="firstName" placeholder="Enter your first name" required>
+                    </div>
+                    <div class="form-content col-md-6">
+                        <label for="lastName">Last Name</label>
+                        <input type="text" class="form-control" id="lastName" placeholder="Enter your last name" required>
+                    </div>
+                </div>
+                <div class="form-content">
+                    <label for="email">Email</label>
+                    <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-content">
+                    <label for="password">Password</label>
+                    <input type="password" class="form-control" id="password" placeholder="Enter your password" required> 
+                </div>
+
+                <div class="register_btn">
+                    <button type="button" class="btn btn-primary " onclick="register()">Register</button>
+                    <p class=" mt-3">Have an account? <a href="login.html">Login</a></p>
+                </div>
+
+            </form>
+        </div><!-- /form-container -->
+    </div><!-- /container -->
+
+    <script src="javascript/script.js"></script>
+</body>
+</html>

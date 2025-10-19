@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+    <nav>
+        <a class="logo-name" href="home.html">
+            <img class="logo" src="images/images.jpg" alt="logo"></img>
+            <h2 class="logo-h1">apple</h2>
+        </a>
+
+        <div class="homenav-btns ">
+            <span id="usernameDisplay" class="ml-3 mr-3 "></span>
+            <li class="nav-item dropdown" style="list-style: none;">
+                <a class="nav-link" href="#" role="button" id="cartDropdown">
+                    <i class="fas fa-shopping-cart"></i> <span id="cartCount">0</span>
+                </a>
+                <div id="cartDropdownMenu" class="dropdown-menu cart-dropdown">
+                    <div id="cartDropdownItems"></div>
+                    <div class="dropdown-divider"></div>
+                    <a class="dropdown-item" href="cart.html">View All Products</a>
+                </div>
+            </li>
+    
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+    </nav>
+
+
+    <div class="search-sec d-flex">
+        <div class="select-container">
+            <select id="searchType" class="form-control">
+                <option>Search by Product Name</option>
+                <option>Search by Category</option>
+            </select>
+        </div>
+        <div class="input-container ms-5">
+            <input class="search-bar" type="text" id="searchBox" placeholder="Search...">
+        </div>
+        <div class="search-btn-container">
+            <button class="search-btn" onclick="searchProducts()">Search</button>
+        </div>
+    </div><!-- /search-sec -->
+  
+    
+
+
+    <!-- Products Cards -->
+    <div class="container mt-5" id="products-container">
+    <div class="row" id="products-row"></div>
+    </div> 
+
+
+
+    <script src="javascript/bootstrap.min.js"></script>
+    <script src="javascript/script.js"></script>
+</body>
+</html>
